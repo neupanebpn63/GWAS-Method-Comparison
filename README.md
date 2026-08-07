@@ -80,6 +80,13 @@ If you use this repository, please cite the associated preprint:
 
 ---
 
+## License
+
+The source code in this repository is released under the MIT License.
+
+The processed genotype files (`myGD.txt` and `myGM.txt`) were derived from genotypic data obtained from the T3 Wheat Database. Users should consult the original data source for any applicable terms or conditions governing use and redistribution of the underlying data.
+
+---
 ## Contact
 
 **Bipin Neupane**  
